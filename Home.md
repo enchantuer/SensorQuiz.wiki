@@ -59,3 +59,6 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
 * Améliorations :
   * Ajouter et utiliser un thème personnalisé (colorScheme, typography, shape).
   * Ajouter des animations et des transitions.
+
+## Modification
+Aucune modification lier a la présentation n'est prévue
