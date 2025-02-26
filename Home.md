@@ -26,6 +26,7 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
   * Écran Localisation : Partie graphique implémenté.
   * Écran Question : Partie graphique implémenté pour un type de question.
   * Écran Results : Partie graphique implémenté pour le mode solo.
+  * Écran MultiplayerMenu : Partie graphique implémenté.
   * Écran Lobby : Partie graphique implémenté.
 * Composants :
   * SensorQuizTopAppBar : Composant réutilisable pour la barre d'application.
@@ -39,6 +40,11 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
   * Création du viewModel
   * Implémentation du viewModel
   * Création des statistiques
+* Multijoueur :
+  * Création de lobby
+  * Rejoindre un lobby
+  * Partage des questions
+  * Partage des résultats
 * Contenu des écrans :
   * Settings : Sauvegarde des préférences
   * Lobby : Sauvegarde des paramètre de la partie
