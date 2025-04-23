@@ -32,17 +32,17 @@ Ce projet m’a permis d’apprendre Kotlin à travers l’utilisation de Jetpac
 * Développement de la barre de progression.
 * Intégration du système de partage de code dans le lobby.
 * Développement du système de réponse aux questions.
-### Autocritiques
+## Autocritiques
 Ce projet m’a permis de renforcer mes compétences en **Kotlin** et en **UI mobile avec Jetpack Compose**.  
 Je suis satisfait d’avoir réussi à structurer plusieurs écrans, et à gérer la navigation.
 
-## Ce que je ferais différemment :
+### Ce que je ferais différemment :
 * Mieux planifier les tâches pour éviter les périodes de rush en fin de projet.
 * Tester plus tôt sur plusieurs tailles d’écran, car certains éléments ne s’affichaient pas bien sur petits téléphones.
 * Anticiper la logique du mode multijoueur dès le début pour faciliter l’intégration.
 * Mieux équilibrer mon temps entre les cours, le développement et les tests.
 
-## Ce que j’ai bien réussi :
+### Ce que j’ai bien réussi :
 * Création d’une interface claire et esthétique.
 * Intégration de la logique du quiz et des capteurs.
 * Implémentation du système de progression et des catégories.
