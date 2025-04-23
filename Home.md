@@ -18,11 +18,10 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
 * Structure de l'application :
   * Navigation basic entre les différents écrans (Menu, Settings, Theme, Localisation, Question, Results, Lobby).
   * Utilisation de TopAppBar pour la barre d'application.
-  * Utilisation de LinearProgressIndicator pour la barre de progression.
 * Écrans :
   * Écran Menu : Implémenté avec des boutons pour naviguer vers d'autres écrans.
-  * Écran Settings : Partie graphique implémenté.
-  * Écran Theme : Partie graphique implémenté.
+  * Écran Settings : Implémenté.
+  * Écran Theme : Implémenté.
   * Écran Question : Implémenté.
   * Écran Results : Solo et multijoueur implémenté.
   * Écran MultiplayerMenu : Implémenté.
@@ -48,21 +47,19 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
   * Gestion du cycle de vie
 * Améliorations :
   * Ajouter des animations de réponse.
+  * Ajouter et utiliser un thème personnalisé.
 * Gestion des données :
   * Utilisation de Firebase pour gerer les lobby et le partage des question / scores pour le lobby
-  * Implémenter la gestion des données (questions, réponses, scores, préférences, statistiques, badges).
+  * Sauvegarde des préférences avec SharedPreferences
+* Settings :
+  * Sauvegarde des préférences : Pseudo et utilisation des capteurs
+* Lobby :
+  * Sauvegarde des paramètre de la partie : Catégorie
+
 
 ### A Faire
-* Contenu des écrans :
-  * Settings : Sauvegarde des préférences
-  * Lobby : Sauvegarde des paramètre de la partie
-  * Theme : Sauvegarde du choix de la catégorie
-* Gestion des données :
-  * Implémenter la sauvegarde des préférences avec SharedPreferences).
 * Gestion des capteurs :
   * Vérification de l'accès au capteurs.
-* Améliorations :
-  * Ajouter et utiliser un thème personnalisé.
 
 ## Modification
 * Localisation:
