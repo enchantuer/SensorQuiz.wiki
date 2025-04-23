@@ -6,12 +6,18 @@ SensorQuiz
 SensorQuiz est une application Android qui propose des quiz interactifs, en utilisant des capteurs afin de répondre aux questions.
 SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
 
+### Bande Annonce
+https://github.com/user-attachments/assets/ad12cf11-a8a1-487d-bcb2-78f1e50d9e55
+
 ### Environnement de développement
 * **Target SDK** : 35
 * **Type Emulateur** : Téléphone
+
 * **Emulateur** : Pixel 8 API 35
 * **Dimension Ecran** : 6.17 pouces, 1080x2400, 420dpi
 * **Orientation Ecran** : Portrait
+
+***
 
 ## Avancement
 ### Fait
