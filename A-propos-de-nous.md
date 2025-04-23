@@ -24,6 +24,7 @@ Ce projet m'a permis d'apprendre a utiliser Jetpack Compose et le principe de co
 
 ## Contribution et Apprentissages
 Ce projet m’a permis d’apprendre Kotlin à travers l’utilisation de Jetpack Compose, en comprenant notamment le principe de composition et de recomposition.
+
 ### Contribution
 * Création de l’interface utilisateur (UI) et de l’expérience utilisateur (UX).
 * Conception du logo et de la maquette.
@@ -32,6 +33,7 @@ Ce projet m’a permis d’apprendre Kotlin à travers l’utilisation de Jetpac
 * Développement de la barre de progression.
 * Intégration du système de partage de code dans le lobby.
 * Développement du système de réponse aux questions.
+
 ## Autocritiques
 Ce projet m’a permis de renforcer mes compétences en **Kotlin** et en **UI mobile avec Jetpack Compose**.  
 Je suis satisfait d’avoir réussi à structurer plusieurs écrans, et à gérer la navigation.
@@ -49,3 +51,9 @@ Je suis satisfait d’avoir réussi à structurer plusieurs écrans, et à gére
 * Travail structuré malgré les défis techniques et organisationnels.
 
 > Ce projet m’a permis d’apprendre à mieux gérer un projet complet, à collaborer efficacement, et à améliorer mon autonomie en développement mobile.
+
+# Bi Tah Guy Daniel DIALLO
+## Expérience initiale
+* Intérêt pour la programmation .
+* Première utilisation d'Android Studio et Jetpack Compose
+* Petit expérience en Développement web
