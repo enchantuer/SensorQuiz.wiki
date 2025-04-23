@@ -59,3 +59,13 @@ Je suis satisfait d’avoir réussi à structurer plusieurs écrans, et à gére
 * Intérêt pour la programmation .
 * Première utilisation d'Android Studio et Jetpack Compose
 * Petit expérience en Développement web
+## Contribution et Apprentissages
+Dès mes premiers pas dans le développement mobile, j’ai été confronté à une multitude de défis qui m’ont permis de mieux comprendre les enjeux techniques et ergonomiques propres à ce domaine.
+## Autocritiques
+Au cours de ce projet en informatique mobile, j’ai pu approfondir mes compétences dans le développement d’applications Android, en particulier avec l’utilisation de [Kotlin/Java] et du framework Android Studio. Globalement, je suis satisfait du travail accompli, mais plusieurs points méritent une réflexion critique.
+Points positifs :
+
+Montée en compétence technique : J’ai acquis une meilleure maîtrise de la gestion des interfaces utilisateurs responsives et de la gestion du cycle de vie des activités/fragments.
+Travail en autonomie : J’ai su organiser mon temps pour livrer une application fonctionnelle malgré les contraintes techniques et de calendrier.
+Axes d’amélioration :
+Gestion du temps : La planification initiale n’a pas toujours été respectée. J’ai sous-estimé le temps nécessaire pour corriger certains bugs complexes.
