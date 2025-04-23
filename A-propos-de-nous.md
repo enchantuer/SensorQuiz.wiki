@@ -2,7 +2,7 @@
 ## Expérience initiale
 * Intérêt pour la programmation dans tous les language.
 * Première utilisation d'Android Studio et de Jetpack Compose
-* Petit expérience en Java
+* Petite expérience en Java
 
 ## Contribution et Apprentissages
 Ce projet m'a permis d'apprendre a utiliser Jetpack Compose et le principe de composition / recomposition. J'ai aussi pu apprendre à utiliser les capteurs sur une application mobile et à respecter le cycle de vie de l'application.
@@ -20,9 +20,8 @@ Ce projet m'a permis d'apprendre a utiliser Jetpack Compose et le principe de co
 
 # Alpha Ciré Wilann
 ## Expérience initiale
-* Intérêt pour la programmation dans tous les language.
 * Première utilisation d'Android Studio et Jetpack Compose
-* Petit expérience en Développement web
+* Petite expérience en Développement web
 
 ## Contribution et Apprentissages
 Ce projet m’a permis d’apprendre Kotlin à travers l’utilisation de Jetpack Compose, en comprenant notamment le principe de composition et de recomposition.
@@ -56,9 +55,9 @@ Je suis satisfait d’avoir réussi à structurer plusieurs écrans, et à gére
 
 # Bi Tah Guy Daniel DIALLO
 ## Expérience initiale
-* Intérêt pour la programmation .
+* Intérêt pour la programmation.
 * Première utilisation d'Android Studio et Jetpack Compose
-* Petit expérience en Développement web
+* Pas une grande expérience
 ## Contribution et Apprentissages
 Dès mes premiers pas dans le développement mobile, j’ai été confronté à une multitude de défis qui m’ont permis de mieux comprendre les enjeux techniques et ergonomiques propres à ce domaine.
 ## Autocritiques
