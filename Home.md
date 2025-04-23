@@ -23,49 +23,49 @@ SensorQuiz propose un mode multijoueur afin d'affronter ses amis.
   * Écran Menu : Implémenté avec des boutons pour naviguer vers d'autres écrans.
   * Écran Settings : Partie graphique implémenté.
   * Écran Theme : Partie graphique implémenté.
-  * Écran Localisation : Partie graphique implémenté.
-  * Écran Question : Partie graphique implémenté pour un type de question.
-  * Écran Results : Partie graphique implémenté pour le mode solo.
-  * Écran MultiplayerMenu : Partie graphique implémenté.
-  * Écran Lobby : Partie graphique implémenté.
+  * Écran Question : Implémenté.
+  * Écran Results : Solo et multijoueur implémenté.
+  * Écran MultiplayerMenu : Implémenté.
+  * Écran Lobby : Implémenté.
 * Composants :
   * SensorQuizTopAppBar : Composant réutilisable pour la barre d'application.
   * Gestion de la navigation "back".
   * Gestion du bouton "Settings".
-  * Gestion de la barre de progression pour les question.
-
-### A Faire
 * ViewModel:
-  * Création des uiState
-  * Création du viewModel
-  * Implémentation du viewModel
-  * Création des statistiques
+  * Implémenté
 * Multijoueur :
   * Création de lobby
   * Rejoindre un lobby
   * Partage des questions
   * Partage des résultats
+* Questions : 
+  * Vérification de la réponse
+  * Actualisation du score et des statistiques
+  * Utilisation des capteurs pours répondre (pencher et secouer)
+  * Gestion de la barre de progression pour les question.
+* Gestion des capteurs :
+  * Logique pour utiliser les capteurs.
+  * Gestion du cycle de vie
+* Améliorations :
+  * Ajouter des animations de réponse.
+* Gestion des données :
+  * Utilisation de Firebase pour gerer les lobby et le partage des question / scores pour le lobby
+  * Implémenter la gestion des données (questions, réponses, scores, préférences, statistiques, badges).
+
+### A Faire
 * Contenu des écrans :
   * Settings : Sauvegarde des préférences
   * Lobby : Sauvegarde des paramètre de la partie
-  * Questions : 
-    * Vérification de la réponse
-    * Actualisation du score et des statistiques
-    * Implémentation des question capteurs
-    * Utilisation des capteurs pours répondre (pencher et secouer)
   * Theme : Sauvegarde du choix de la catégorie
-  * Localisation : Sauvegarde du choix de l'utilisation de la localisation
-  * Badges : Ajout d'une page de badges
-  * Écran Results pour le multijoueur
 * Gestion des données :
-  * Implémenter la gestion des données (questions, réponses, scores, préférences, statistiques, badges).
-  * Utiliser un stockage de données locale.
+  * Implémenter la sauvegarde des préférences avec SharedPreferences).
 * Gestion des capteurs :
-  * Implémenter la logique pour utiliser les capteurs.
   * Vérification de l'accès au capteurs.
 * Améliorations :
-  * Ajouter et utiliser un thème personnalisé (colorScheme, typography, shape).
-  * Ajouter des animations et des transitions.
+  * Ajouter et utiliser un thème personnalisé.
 
 ## Modification
-Aucune modification liée à la présentation n'est prévue
+* Localisation:
+  * Nous avons décider finalement de ne pas faire de question
+* Badges:
+  * Nous avons décider de ne pas implémenter les badges 
