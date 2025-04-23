@@ -15,6 +15,8 @@ Ce projet m'a permis d'apprendre a utiliser Jetpack Compose et le principe de co
 * Settings
 * Système de réponse aux questions
 * Merge les Pull Request
+* Réalisation du wiki
+* Réalisation de la vidéo
 
 # Alpha Ciré Wilann
 ## Expérience initiale
